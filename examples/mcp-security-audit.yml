@@ -1,0 +1,18 @@
+name: MCP Security & Token Audit
+
+on:
+  workflow_dispatch:
+    inputs:
+      endpoint:
+        description: "Deployed Remote MCP endpoint URL (e.g. https://your-app.vercel.app/mcp)"
+        required: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Audit MCP endpoint (read-only)
+        uses: fungfungfung/flabs-mcp-security-action@v1.0.0
+        with:
+          endpoint: ${{ inputs.endpoint }}
+          fail-under: "75"

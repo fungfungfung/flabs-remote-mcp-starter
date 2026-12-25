@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.fungfungfung/flabs-remote-mcp-starter",
+  "description": "Minimal FastAPI + Vercel Streamable HTTP remote MCP server template with read-only tool annotations, rate limiting, and CI security audit.",
+  "repository": { "url": "https://github.com/fungfungfung/flabs-remote-mcp-starter", "source": "github" },
+  "version_detail": { "version": "1.0.0", "release_date": "2026-12-25T12:40:00Z", "is_latest": true },
+  "remotes": [{ "transport_type": "streamable-http", "url": "https://your-app.vercel.app/mcp" }]
+}
